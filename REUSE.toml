@@ -1,0 +1,18 @@
+version = 1
+SPDX-PackageName = "wrpzap"
+SPDX-PackageSupplier = "Weston Schmidt <weston_schmidt@d73.dev>"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/wrpzap"
+
+[[annotations]]
+path = [
+    "go.mod",
+    "go.sum",
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "MAINTAINERS.md",
+    "NOTICE",
+    "README.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
