@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrpzap
+module github.com/rdkcentral/wrpzap
 
 go 1.23.1
 
