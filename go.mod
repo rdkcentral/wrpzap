@@ -3,7 +3,7 @@ module github.com/rdkcentral/wrpzap
 go 1.26.10
 
 require (
-	github.com/rdkcentral/wrp-go/v3 v3.7.3
+	github.com/rdkcentral/wrp-go/v3 v3.7.5
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/zap v1.28.0
 )
